@@ -1,0 +1,107 @@
+- generic [active] [ref=e1]:
+  - link "Saltar al contenido" [ref=e2] [cursor=pointer]:
+    - /url: "#contenido"
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "YersonComponents, inicio" [ref=e5] [cursor=pointer]:
+        - /url: index.html
+        - generic [ref=e7]:
+          - text: YersonComponents
+          - generic [ref=e8]: Hardware seleccionado
+      - navigation "Navegación principal" [ref=e9]:
+        - link "Componentes" [ref=e10] [cursor=pointer]:
+          - /url: index.html
+        - link "Catálogo" [ref=e11] [cursor=pointer]:
+          - /url: index.html#catalogo
+        - link "Acerca de mí" [ref=e12] [cursor=pointer]:
+          - /url: acerca.html
+        - link "Contacto" [ref=e13] [cursor=pointer]:
+          - /url: contacto.html
+      - generic [ref=e14]:
+        - button "Carrito 0" [ref=e15] [cursor=pointer]:
+          - text: Carrito
+          - generic [ref=e16]: "0"
+        - link "Ver catálogo" [ref=e17] [cursor=pointer]:
+          - /url: index.html#catalogo
+  - main [ref=e18]:
+    - region [ref=e19]:
+      - generic [ref=e20]:
+        - generic [ref=e21]:
+          - generic [ref=e22]: Ventas y compatibilidad
+          - heading "Consulta stock o arma tu lista de piezas." [level=1] [ref=e23]
+          - paragraph [ref=e24]: Indícame qué componentes necesitas o cómo está tu PC actual para revisar compatibilidad física, consumo y disponibilidad.
+          - generic [ref=e25]:
+            - generic [ref=e26]:
+              - generic [ref=e27]: "01"
+              - generic [ref=e28]:
+                - generic [ref=e29]: Correo
+                - link "ventas@yersoncomponents.com" [ref=e30] [cursor=pointer]:
+                  - /url: mailto:ventas@yersoncomponents.com
+            - generic [ref=e31]:
+              - generic [ref=e32]: "02"
+              - generic [ref=e33]:
+                - generic [ref=e34]: WhatsApp
+                - link "+57 300 000 0000" [ref=e35] [cursor=pointer]:
+                  - /url: https://wa.me/573000000000
+            - generic [ref=e36]:
+              - generic [ref=e37]: "03"
+              - generic [ref=e38]:
+                - generic [ref=e39]: Horario
+                - text: Lunes a Sábado, 9:00 a 19:00
+          - paragraph [ref=e40]: "Respuesta estimada: menos de dos horas hábiles."
+        - generic [ref=e42]:
+          - generic [ref=e43]:
+            - generic [ref=e44]: Nombre completo
+            - textbox "Nombre completo" [ref=e45]:
+              - /placeholder: Ej. Andrés Morales
+          - generic [ref=e46]:
+            - generic [ref=e47]: Correo electrónico
+            - textbox "Correo electrónico" [ref=e48]:
+              - /placeholder: tu@correo.com
+          - generic [ref=e49]:
+            - generic [ref=e50]: Tipo de solicitud
+            - combobox "Tipo de solicitud" [ref=e51]:
+              - option "Comprar componentes del catálogo" [selected]
+              - option "Revisar compatibilidad de mi PC"
+              - option "Cotizar lista completa de piezas"
+          - generic [ref=e52]:
+            - generic [ref=e53]: Detalles de tu PC o componentes deseados
+            - textbox "Detalles de tu PC o componentes deseados" [ref=e54]:
+              - /placeholder: Ej. Tengo una placa B650 y fuente de 750 W, quiero cotizar GPU y memoria DDR5.
+          - generic [ref=e55]:
+            - button "Enviar consulta" [ref=e56] [cursor=pointer]
+            - button "WhatsApp" [ref=e57] [cursor=pointer]
+  - contentinfo [ref=e58]:
+    - generic [ref=e59]:
+      - generic [ref=e60]:
+        - link "YersonComponents Hardware seleccionado" [ref=e61] [cursor=pointer]:
+          - /url: index.html
+          - generic [ref=e63]:
+            - text: YersonComponents
+            - generic [ref=e64]: Hardware seleccionado
+        - paragraph [ref=e65]: Venta de componentes y asesoría para armados a medida.
+      - generic [ref=e66]:
+        - heading "Navegación" [level=2] [ref=e67]
+        - list [ref=e68]:
+          - listitem [ref=e69]:
+            - link "Componentes" [ref=e70] [cursor=pointer]:
+              - /url: index.html
+          - listitem [ref=e71]:
+            - link "Catálogo" [ref=e72] [cursor=pointer]:
+              - /url: index.html#catalogo
+          - listitem [ref=e73]:
+            - link "Acerca de mí" [ref=e74] [cursor=pointer]:
+              - /url: acerca.html
+          - listitem [ref=e75]:
+            - link "Contacto y cotizaciones" [ref=e76] [cursor=pointer]:
+              - /url: contacto.html
+      - generic [ref=e77]:
+        - heading "Contacto y derechos" [level=2] [ref=e78]
+        - list [ref=e79]:
+          - listitem [ref=e80]:
+            - link "ventas@yersoncomponents.com" [ref=e81] [cursor=pointer]:
+              - /url: mailto:ventas@yersoncomponents.com
+          - listitem [ref=e82]:
+            - link "WhatsApp directo" [ref=e83] [cursor=pointer]:
+              - /url: https://wa.me/573000000000
+          - listitem [ref=e84]: © 2026 YersonComponents. Todos los derechos reservados.

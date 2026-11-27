@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1A0B2E" />
+  <meta name="description" content="YersonComponents: consulta stock, revisa compatibilidad y solicita una cotización de componentes." />
+  <title>Contacto y cotización | YersonComponents</title>
+  <link rel="icon" href="logo-gatito.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="YersonComponents, inicio">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__name">YersonComponents<span class="brand__tag">Hardware seleccionado</span></span>
+      </a>
+
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="index.html">Componentes</a>
+        <a href="index.html#catalogo">Catálogo</a>
+        <a href="acerca.html">Acerca de mí</a>
+        <a class="is-active" href="contacto.html" aria-current="page">Contacto</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="btn" type="button" onclick="abrirCarrito()">
+          Carrito <span class="count contador-carrito-badge">0</span>
+        </button>
+        <a class="btn btn--primary btn--secondary" href="index.html#catalogo">Ver catálogo</a>
+        <button class="menu-toggle" type="button" onclick="toggleMenuMovil()" aria-controls="menu-movil" aria-expanded="false" aria-label="Abrir menú">
+          <svg class="icon-open" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg class="icon-close" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M5 5l14 14M19 5L5 19" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="menu-movil" class="nav--mobile" aria-label="Navegación móvil">
+      <a href="index.html">Componentes</a>
+      <a href="index.html#catalogo">Catálogo</a>
+      <a href="acerca.html">Acerca de mí</a>
+      <a href="contacto.html" aria-current="page">Contacto</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" aria-labelledby="titulo-contacto">
+      <div class="container split">
+        <div>
+          <span class="eyebrow">Ventas y compatibilidad</span>
+          <h1 class="display" id="titulo-contacto">Consulta stock o arma tu lista de piezas.</h1>
+          <p class="lede">Indícame qué componentes necesitas o cómo está tu PC actual para revisar compatibilidad física, consumo y disponibilidad.</p>
+          <div class="contact-list">
+            <div class="contact-item"><span class="contact-item__mark">01</span><div><span>Correo</span><a href="mailto:ventas@yersoncomponents.com">ventas@yersoncomponents.com</a></div></div>
+            <div class="contact-item"><span class="contact-item__mark">02</span><div><span>WhatsApp</span><a href="https://wa.me/573000000000" target="_blank" rel="noopener noreferrer">+57 300 000 0000</a></div></div>
+            <div class="contact-item"><span class="contact-item__mark">03</span><div><span>Horario</span>Lunes a Sábado, 9:00 a 19:00</div></div>
+          </div>
+          <p class="note">Respuesta estimada: menos de dos horas hábiles.</p>
+        </div>
+
+        <div>
+          <div id="banner-carrito-contacto" class="banner hidden" role="status">
+            <span>Lista seleccionada: <strong id="banner-cant-items">0</strong> piezas · Subtotal <strong id="banner-total-items">$0.00</strong></span>
+            <button class="text-link" type="button" onclick="abrirCarrito()">Ver / Editar</button>
+          </div>
+
+          <form id="formulario-contacto" class="form-grid" onsubmit="enviarConsulta(event)" novalidate>
+            <div class="field">
+              <label for="nombre">Nombre completo</label>
+              <input id="nombre" name="nombre" type="text" autocomplete="name" required placeholder="Ej. Andrés Morales" aria-describedby="error-nombre" />
+              <p class="field__error" id="error-nombre" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="correo">Correo electrónico</label>
+              <input id="correo" name="correo" type="email" spellcheck="false" required placeholder="tu@correo.com" aria-describedby="error-correo" />
+              <p class="field__error" id="error-correo" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="asunto">Tipo de solicitud</label>
+              <select id="asunto" name="asunto">
+                <option value="compra">Comprar componentes del catálogo</option>
+                <option value="compatibilidad">Revisar compatibilidad de mi PC</option>
+                <option value="cotizacion">Cotizar lista completa de piezas</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="mensaje">Detalles de tu PC o componentes deseados</label>
+              <textarea id="mensaje" name="mensaje" rows="6" required placeholder="Ej. Tengo una placa B650 y fuente de 750 W, quiero cotizar GPU y memoria DDR5." aria-describedby="error-mensaje"></textarea>
+              <p class="field__error" id="error-mensaje" role="alert"></p>
+            </div>
+            <div class="form-actions">
+              <button class="btn btn--primary" type="submit">Enviar consulta</button>
+              <button class="btn" type="button" onclick="enviarPorWhatsApp()">WhatsApp</button>
+            </div>
+            <p id="confirmacion-envio" class="note hidden" role="status">Consulta registrada. Te responderé con el análisis de compatibilidad.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="modal-carrito" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="titulo-carrito">
+    <div class="modal__panel">
+      <div class="modal__head">
+        <h2 id="titulo-carrito">Lista de componentes</h2>
+        <button class="text-link" type="button" onclick="cerrarCarrito()">Cerrar</button>
+      </div>
+      <div id="lista-carrito" class="modal__list"></div>
+      <div class="modal__foot">
+        <span>Subtotal estimado</span>
+        <span id="total-carrito" class="price">$0.00</span>
+      </div>
+      <div class="modal__actions">
+        <button class="btn btn--primary" type="button" onclick="cerrarCarrito()">Continuar con el formulario</button>
+        <div class="form-actions">
+          <button class="text-link" type="button" onclick="vaciarCarrito()">Vaciar lista</button>
+          <button class="text-link" type="button" onclick="cerrarCarrito()">Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div>
+        <a class="brand" href="index.html">
+          <span class="brand__mark" aria-hidden="true"></span>
+          <span class="brand__name">YersonComponents<span class="brand__tag">Hardware seleccionado</span></span>
+        </a>
+        <p class="lede">Venta de componentes y asesoría para armados a medida.</p>
+      </div>
+      <div>
+        <h2>Navegación</h2>
+        <ul>
+          <li><a href="index.html">Componentes</a></li>
+          <li><a href="index.html#catalogo">Catálogo</a></li>
+          <li><a href="acerca.html">Acerca de mí</a></li>
+          <li><a href="contacto.html">Contacto y cotizaciones</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Contacto y derechos</h2>
+        <ul>
+          <li><a href="mailto:ventas@yersoncomponents.com">ventas@yersoncomponents.com</a></li>
+          <li><a href="https://wa.me/573000000000">WhatsApp directo</a></li>
+          <li><small>© 2026 YersonComponents. Todos los derechos reservados.</small></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script>
+    function mostrarError(id, mensaje) {
+      const nodo = document.getElementById(id);
+      if (!nodo) return;
+      nodo.textContent = mensaje;
+      nodo.classList.add('is-visible');
+    }
+
+    function limpiarErrores(formulario) {
+      formulario.querySelectorAll('.field__error').forEach((nodo) => {
+        nodo.textContent = '';
+        nodo.classList.remove('is-visible');
+      });
+    }
+
+    function enviarConsulta(e) {
+      e.preventDefault();
+      const formulario = e.target;
+      limpiarErrores(formulario);
+      let valido = true;
+      let primerCampo = null;
+      for (const id of ['nombre', 'mensaje']) {
+        const campo = document.getElementById(id);
+        if (!campo.value.trim()) {
+          mostrarError(`error-${id}`, 'Completa este campo para continuar.');
+          if (!primerCampo) primerCampo = campo;
+          valido = false;
+        }
+      }
+      const correo = document.getElementById('correo');
+      if (!correo.value.trim() || !correo.checkValidity()) {
+        mostrarError('error-correo', 'Escribe un correo válido para la respuesta.');
+        if (!primerCampo) primerCampo = correo;
+        valido = false;
+      }
+      if (primerCampo) primerCampo.focus();
+      if (!valido) return;
+      document.getElementById('confirmacion-envio').classList.remove('hidden');
+      mostrarToast('Consulta registrada');
+      formulario.reset();
+    }
+
+    function enviarPorWhatsApp() {
+      const nombre = document.getElementById('nombre').value || 'Cliente';
+      const mensaje = document.getElementById('mensaje').value;
+      const texto = `Hola YersonComponents, soy ${nombre}.\n\n${mensaje}`;
+      const url = `https://wa.me/573000000000?text=${encodeURIComponent(texto)}`;
+      window.open(url, '_blank');
+    }
+  </script>
+</body>
+</html>

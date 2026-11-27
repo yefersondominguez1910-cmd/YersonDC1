@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1A0B2E" />
+  <meta name="description" content="YersonComponents: compatibilidad, catálogo y cotización de componentes en una sola página." />
+  <title>YersonComponents | Catálogo y cotización en una página</title>
+  <link rel="icon" href="logo-gatito.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#hero" aria-label="YersonComponents, inicio">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__name">YersonComponents<span class="brand__tag">Hardware seleccionado</span></span>
+      </a>
+
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="#hero">Inicio</a>
+        <a href="#ventajas">Ventajas</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#acerca">Acerca de mí</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="btn" type="button" onclick="abrirCarrito()">
+          Carrito <span class="count contador-carrito-badge">0</span>
+        </button>
+        <a class="btn btn--primary btn--secondary" href="#contacto">Cotizar PC</a>
+        <button class="menu-toggle" type="button" onclick="toggleMenuMovil()" aria-controls="menu-movil" aria-expanded="false" aria-label="Abrir menú">
+          <svg id="icono-menu-abrir" class="icon-open" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg id="icono-menu-cerrar" class="icon-close" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M5 5l14 14M19 5L5 19" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="menu-movil" class="nav--mobile" aria-label="Navegación móvil">
+      <a href="#hero" onclick="toggleMenuMovil()">Inicio</a>
+      <a href="#ventajas" onclick="toggleMenuMovil()">Ventajas</a>
+      <a href="#catalogo" onclick="toggleMenuMovil()">Catálogo</a>
+      <a href="#acerca" onclick="toggleMenuMovil()">Acerca de mí</a>
+      <a href="#contacto" onclick="toggleMenuMovil()">Contacto</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section id="hero" class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <span class="eyebrow">GPUs, CPUs, RAM DDR5 y refrigeración</span>
+          <h1 class="display">Tu ensamble, revisado pieza por pieza.</h1>
+          <p class="lede">
+            Compatibilidad física, consumo eléctrico y embalaje: tres comprobaciones antes de que salga el pedido.
+            <strong>Sin piezas genéricas en la lista.</strong>
+          </p>
+
+          <form class="capture" onsubmit="suscribirOferta(event)">
+            <div class="field">
+              <label for="correo-cupon">Correo para recibir la checklist</label>
+              <input id="correo-cupon" name="correo-cupon" type="email" spellcheck="false" required placeholder="tu@correo.com" aria-describedby="error-correo-cupon" />
+              <p class="field__error" id="error-correo-cupon" role="alert"></p>
+            </div>
+            <button class="btn btn--primary" type="submit">Enviar checklist</button>
+          </form>
+          <p id="mensaje-vip" class="note hidden" role="status">Checklist enviado. Revisa tu bandeja de entrada.</p>
+        </div>
+
+        <div class="hero__figure">
+          <div class="spec-card">
+            <div class="spec-card__top">
+              <span>Ficha 001 / revisión</span>
+              <span>Una página</span>
+            </div>
+            <div class="spec-card__body">
+              <h2>Lo que reviso antes de cotizar</h2>
+              <p class="lede">Un mismo criterio para el catálogo, la asesoría y el envío.</p>
+              <dl class="spec-rows">
+                <div class="spec-row"><dt>Socket</dt><dd>AM5 / LGA1700</dd></div>
+                <div class="spec-row"><dt>Memoria</dt><dd>DDR5 · 6000 MT/s</dd></div>
+                <div class="spec-row"><dt>Fuente recomendada</dt><dd>650 W o superior</dd></div>
+                <div class="spec-row"><dt>Empaque</dt><dd>Antiestático · espuma 22 mm</dd></div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="ventajas" aria-labelledby="titulo-ventajas">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Proceso</span>
+            <h2 class="section__title" id="titulo-ventajas">Tres comprobaciones antes de enviar</h2>
+          </div>
+          <p class="lede">Cada elección pasa por los mismos filtros, sin importar el presupuesto.</p>
+        </div>
+
+        <div class="feature-list">
+          <article class="feature">
+            <span class="feature__index">01</span>
+            <div class="feature__text"><h3>Compatible con tu placa</h3></div>
+            <p>Contrastamos socket, chipset, zócalo del disipador y ranuras libres con el modelo exacto de tu equipo.</p>
+          </article>
+          <article class="feature">
+            <span class="feature__index">02</span>
+            <div class="feature__text"><h3>Presupuesto eléctrico claro</h3></div>
+            <p>Calculamos consumo estimado y dejo margen para picos de carga. Si la fuente queda justa, lo digo antes de que compres.</p>
+          </article>
+          <article class="feature">
+            <span class="feature__index">03</span>
+            <div class="feature__text"><h3>Protección en el viaje</h3></div>
+            <p>Bolsa antiestática, espuma de alta densidad y caja reforzada. El embalaje se elige según el componente.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="catalogo" aria-labelledby="titulo-catalogo">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Catálogo</span>
+            <h2 class="section__title" id="titulo-catalogo">Piezas disponibles</h2>
+          </div>
+          <p class="lede">Precios en USD. La cotización final se confirma con stock y tiempo de entrega.</p>
+        </div>
+
+        <div class="catalog">
+          <article class="product">
+            <div class="product__art">
+              <svg viewBox="0 0 240 180" width="240" height="180" role="img" aria-label="Dibujo esquemático de una tarjeta gráfica con dos ventiladores">
+                <rect class="art-fill" x="18" y="42" width="204" height="88" rx="3" />
+                <rect class="art-line" x="18" y="42" width="204" height="88" rx="3" />
+                <circle class="art-line" cx="82" cy="86" r="27" />
+                <circle class="art-line" cx="158" cy="86" r="27" />
+                <circle class="art-accent" cx="82" cy="86" r="5" />
+                <circle class="art-accent" cx="158" cy="86" r="5" />
+                <path class="art-line" d="M18 130h204M40 130v16h118v-16" />
+              </svg>
+            </div>
+            <span class="product__code">GPU · 4070S-12G</span>
+            <h3>RTX 4070 Super 12GB OC</h3>
+            <p>Triple ventilador, 1440p estable y salida para tres monitores.</p>
+            <div class="product__foot">
+              <span class="price">$589.00</span>
+              <button class="btn" type="button" onclick="agregarAlCarrito('RTX 4070 Super 12GB OC', 589.00)">Agregar</button>
+            </div>
+          </article>
+
+          <article class="product">
+            <div class="product__art">
+              <svg viewBox="0 0 240 180" width="240" height="180" role="img" aria-label="Dibujo esquemático de un módulo de memoria DDR5">
+                <rect class="art-fill" x="24" y="72" width="192" height="42" rx="2" />
+                <rect class="art-line" x="24" y="72" width="192" height="42" rx="2" />
+                <path class="art-line" d="M24 96h192M52 72v42M78 72v42M104 72v42M130 72v42M156 72v42M182 72v42" />
+                <path class="art-accent" d="M40 114h28M96 114h28M152 114h28" />
+                <path class="art-line" d="M108 114v14h24v-14M60 114v8M180 114v8" />
+              </svg>
+            </div>
+            <span class="product__code">RAM · DDR5-6000</span>
+            <h3>Kit DDR5 32GB (2x16GB) 6000MHz</h3>
+            <p>Latencia CL30, perfil EXPO y altura compatible con disipadores de aire.</p>
+            <div class="product__foot">
+              <span class="price">$124.00</span>
+              <button class="btn" type="button" onclick="agregarAlCarrito('Kit DDR5 32GB (2x16GB) 6000MHz', 124.00)">Agregar</button>
+            </div>
+          </article>
+
+          <article class="product">
+            <div class="product__art">
+              <svg viewBox="0 0 240 180" width="240" height="180" role="img" aria-label="Dibujo esquemático de una unidad SSD M.2 con disipador">
+                <rect class="art-fill" x="28" y="66" width="184" height="48" rx="2" />
+                <rect class="art-line" x="28" y="66" width="184" height="48" rx="2" />
+                <path class="art-line" d="M28 90h184M76 66v48M124 66v48M172 66v48" />
+                <rect class="art-accent" x="44" y="76" width="20" height="28" rx="1" fill="rgba(168,85,247,0.16)" />
+                <path class="art-line" d="M28 114h20v6H28zM192 114h20v6h-20z" />
+              </svg>
+            </div>
+            <span class="product__code">SSD · NVME-2TB</span>
+            <h3>SSD M.2 NVMe 2TB PCIe 4.0</h3>
+            <p>Lecturas de hasta 7,400 MB/s con disipador incluido para cargas largas.</p>
+            <div class="product__foot">
+              <span class="price">$138.00</span>
+              <button class="btn" type="button" onclick="agregarAlCarrito('SSD M.2 NVMe 2TB PCIe 4.0', 138.00)">Agregar</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="acerca" aria-labelledby="titulo-acerca">
+      <div class="container split">
+        <div>
+          <span class="eyebrow">Acerca de mí</span>
+          <h2 class="section__title" id="titulo-acerca">Selección de piezas, no acumulación de modelos</h2>
+          <p class="lede">Trabajo con un catálogo corto para poder revisar cada referencia. Prefiero decir que una pieza no encaja antes que venderla y tener que corregir el ensamble después.</p>
+          <dl class="spec-rows">
+            <div class="spec-row"><dt>Criterio</dt><dd>Rendimiento medido</dd></div>
+            <div class="spec-row"><dt>Compatible</dt><dd>Verificada antes del envío</dd></div>
+            <div class="spec-row"><dt>Seguimiento</dt><dd>Hasta la puesta en marcha</dd></div>
+          </dl>
+        </div>
+        <div class="spec-card">
+          <div class="spec-card__top">
+            <span>Compromiso / 001</span>
+            <span>YersonComponents</span>
+          </div>
+          <div class="spec-card__body">
+            <h3>Rendimiento real</h3>
+            <p class="lede">Frecuencias estables, temperaturas razonables y fases de energía confiables antes que cifras de catálogo.</p>
+            <h3>Balance de plataforma</h3>
+            <p class="lede">Evito combinaciones desbalanceadas entre CPU, GPU, memoria y fuente.</p>
+            <h3>Acompañamiento</h3>
+            <p class="lede">Te oriento con la instalación, los perfiles de memoria y la configuración inicial.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contacto" aria-labelledby="titulo-contacto">
+      <div class="container split">
+        <div>
+          <span class="eyebrow">Ventas y compatibilidad</span>
+          <h2 class="section__title" id="titulo-contacto">Consulta stock o cotiza tu ensamble</h2>
+          <p class="lede">Indícame qué componentes necesitas o cuál es tu PC actual para revisar compatibilidad y disponibilidad.</p>
+          <div class="contact-list">
+            <div class="contact-item"><span class="contact-item__mark">01</span><div><span>Correo</span><a href="mailto:ventas@yersoncomponents.com">ventas@yersoncomponents.com</a></div></div>
+            <div class="contact-item"><span class="contact-item__mark">02</span><div><span>WhatsApp</span><a href="https://wa.me/573000000000" target="_blank" rel="noopener noreferrer">+57 300 000 0000</a></div></div>
+            <div class="contact-item"><span class="contact-item__mark">03</span><div><span>Horario</span>Lunes a Sábado, 9:00 a 19:00</div></div>
+          </div>
+        </div>
+
+        <div>
+          <div id="banner-carrito-contacto" class="banner hidden" role="status">
+            <span>Tienes <strong id="banner-cant-items">0</strong> piezas en la lista · Subtotal <strong id="banner-total-items">$0.00</strong></span>
+            <button class="text-link" type="button" onclick="abrirCarrito()">Ver / Editar</button>
+          </div>
+
+          <form id="formulario-contacto" class="form-grid" onsubmit="enviarConsulta(event)" novalidate>
+            <div class="field">
+              <label for="nombre">Nombre completo</label>
+              <input id="nombre" name="nombre" type="text" autocomplete="name" required placeholder="Ej. Andrés Morales" aria-describedby="error-nombre" />
+              <p class="field__error" id="error-nombre" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="correo">Correo electrónico</label>
+              <input id="correo" name="correo" type="email" spellcheck="false" required placeholder="tu@correo.com" aria-describedby="error-correo" />
+              <p class="field__error" id="error-correo" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="asunto">Tipo de solicitud</label>
+              <select id="asunto" name="asunto">
+                <option value="compra">Comprar componentes del catálogo</option>
+                <option value="compatibilidad">Revisar compatibilidad de mi PC</option>
+                <option value="cotizacion">Cotizar lista completa de piezas</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="mensaje">Detalles de tu PC o componentes deseados</label>
+              <textarea id="mensaje" name="mensaje" rows="5" required placeholder="Ej. Tengo una placa B650 y fuente de 750 W, quiero cotizar GPU y memoria DDR5." aria-describedby="error-mensaje"></textarea>
+              <p class="field__error" id="error-mensaje" role="alert"></p>
+            </div>
+            <div class="form-actions">
+              <button class="btn btn--primary" type="submit">Enviar consulta</button>
+              <button class="btn" type="button" onclick="enviarPorWhatsApp()">WhatsApp</button>
+            </div>
+            <p id="confirmacion-envio" class="note hidden" role="status">Consulta registrada. Te responderé con el análisis de compatibilidad.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="modal-carrito" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="titulo-carrito">
+    <div class="modal__panel">
+      <div class="modal__head">
+        <h2 id="titulo-carrito">Lista de componentes</h2>
+        <button class="text-link" type="button" onclick="cerrarCarrito()">Cerrar</button>
+      </div>
+      <div id="lista-carrito" class="modal__list"></div>
+      <div class="modal__foot">
+        <span>Subtotal estimado</span>
+        <span id="total-carrito" class="price">$0.00</span>
+      </div>
+      <div class="modal__actions">
+        <a class="btn btn--primary" href="#contacto" onclick="cerrarCarrito()">Ir a cotizar</a>
+        <div class="form-actions">
+          <button class="text-link" type="button" onclick="vaciarCarrito()">Vaciar lista</button>
+          <button class="text-link" type="button" onclick="cerrarCarrito()">Seguir explorando</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div>
+        <a class="brand" href="#hero">
+          <span class="brand__mark" aria-hidden="true"></span>
+          <span class="brand__name">YersonComponents<span class="brand__tag">Hardware seleccionado</span></span>
+        </a>
+        <p class="lede">Venta de componentes y asesoría para armados a medida.</p>
+      </div>
+      <div>
+        <h2>Navegación</h2>
+        <ul>
+          <li><a href="#hero">Inicio</a></li>
+          <li><a href="#catalogo">Catálogo</a></li>
+          <li><a href="#acerca">Acerca de mí</a></li>
+          <li><a href="#contacto">Contacto y cotizaciones</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Contacto y derechos</h2>
+        <ul>
+          <li><a href="mailto:ventas@yersoncomponents.com">ventas@yersoncomponents.com</a></li>
+          <li><a href="https://wa.me/573000000000">WhatsApp directo</a></li>
+          <li><small>© 2026 YersonComponents. Todos los derechos reservados.</small></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script>
+    function mostrarError(id, mensaje) {
+      const nodo = document.getElementById(id);
+      if (!nodo) return;
+      nodo.textContent = mensaje;
+      nodo.classList.add('is-visible');
+    }
+
+    function limpiarErrores(formulario) {
+      formulario.querySelectorAll('.field__error').forEach((nodo) => {
+        nodo.textContent = '';
+        nodo.classList.remove('is-visible');
+      });
+    }
+
+    function suscribirOferta(e) {
+      e.preventDefault();
+      const formulario = e.target;
+      limpiarErrores(formulario);
+      const campo = document.getElementById('correo-cupon');
+      if (!campo.value.trim() || !campo.checkValidity()) {
+        mostrarError('error-correo-cupon', 'Escribe un correo válido para recibir la checklist.');
+        campo.focus();
+        return;
+      }
+      document.getElementById('mensaje-vip').classList.remove('hidden');
+      mostrarToast('Checklist enviado a tu correo');
+      formulario.reset();
+    }
+
+    function enviarConsulta(e) {
+      e.preventDefault();
+      const formulario = e.target;
+      limpiarErrores(formulario);
+      let valido = true;
+      let primerCampo = null;
+      for (const id of ['nombre', 'mensaje']) {
+        const campo = document.getElementById(id);
+        if (!campo.value.trim()) {
+          mostrarError(`error-${id}`, 'Completa este campo para continuar.');
+          if (!primerCampo) primerCampo = campo;
+          valido = false;
+        }
+      }
+      const correo = document.getElementById('correo');
+      if (!correo.value.trim() || !correo.checkValidity()) {
+        mostrarError('error-correo', 'Escribe un correo válido para la respuesta.');
+        if (!primerCampo) primerCampo = correo;
+        valido = false;
+      }
+      if (primerCampo) primerCampo.focus();
+      if (!valido) return;
+      document.getElementById('confirmacion-envio').classList.remove('hidden');
+      mostrarToast('Consulta registrada');
+      formulario.reset();
+    }
+
+    function enviarPorWhatsApp() {
+      const nombre = document.getElementById('nombre').value || 'Cliente';
+      const mensaje = document.getElementById('mensaje').value;
+      const texto = `Hola YersonComponents, soy ${nombre}.\n\n${mensaje}`;
+      const url = `https://wa.me/573000000000?text=${encodeURIComponent(texto)}`;
+      window.open(url, '_blank');
+    }
+  </script>
+</body>
+</html>

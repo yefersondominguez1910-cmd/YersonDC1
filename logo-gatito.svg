@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%" role="img" aria-label="Gato de YersonComponents">
+  <rect x="2" y="2" width="196" height="196" rx="4" fill="#1A0B2E" stroke="#A855F7" stroke-width="4"/>
+  <path d="M18 40h30M152 40h30M18 160h30M152 160h30" fill="none" stroke="#7C3AED" stroke-width="2" opacity="0.7"/>
+
+  <path d="M52 92 40 38 92 66" fill="#241038" stroke="#E879F9" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M148 92 160 38 108 66" fill="#241038" stroke="#E879F9" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M57 80 50 52 78 68" fill="none" stroke="#E879F9" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M143 80 150 52 122 68" fill="none" stroke="#E879F9" stroke-width="4" stroke-linejoin="round"/>
+
+  <path d="M52 92c-6 42 14 70 48 70s54-28 48-70c-16 10-80 10-96 0Z" fill="#241038" stroke="#E879F9" stroke-width="5"/>
+
+  <path d="M36 92a64 64 0 0 1 128 0" fill="none" stroke="#A855F7" stroke-width="6" stroke-linecap="round"/>
+  <rect x="26" y="82" width="16" height="34" rx="3" fill="#A855F7" stroke="#E879F9" stroke-width="3"/>
+  <rect x="158" y="82" width="16" height="34" rx="3" fill="#A855F7" stroke="#E879F9" stroke-width="3"/>
+  <path d="M34 116q6 24 30 24" fill="none" stroke="#A855F7" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="64" cy="140" r="4" fill="#E879F9"/>
+
+  <path d="M68 112q9 8 17 0M132 112q-9 8-17 0" fill="none" stroke="#FFF4FF" stroke-width="4" stroke-linecap="round"/>
+  <path d="M95 128h10l-5 5Z" fill="#E879F9"/>
+  <path d="M90 138q10 7 20 0" fill="none" stroke="#FFF4FF" stroke-width="3" stroke-linecap="round"/>
+
+  <path d="M44 121h18M42 130h18M156 121h-18M158 130h-18" fill="none" stroke="#C9B8E8" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+</svg>

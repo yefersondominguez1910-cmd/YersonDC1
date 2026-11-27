@@ -1,0 +1,97 @@
+<h2>Morado, tres maneras</h2>
+<p class="subtitle">Misma tarjeta, misma tipografía redonda, tres paletas de morado. Todas con glow y movimiento, pero sin degradados de plantilla. Haz clic en la que quieras.</p>
+
+<style>
+  .yc2-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; }
+  .yc2-card .card-image { display: block; padding: 0; aspect-ratio: auto; }
+  .yc2-demo { min-height: 240px; padding: 14px 16px 16px; overflow: hidden; }
+  .yc2-demo * { box-sizing: border-box; }
+  .yc2-nav { display: flex; align-items: center; gap: 9px; font-size: 8px; letter-spacing: .07em; text-transform: uppercase; padding-bottom: 9px; border-bottom: 1px solid rgba(255,255,255,.18); }
+  .yc2-nav b { font-size: 11px; letter-spacing: -.02em; text-transform: none; }
+  .yc2-nav span:last-child { margin-left: auto; }
+  .yc2-eyebrow { font-size: 8px; letter-spacing: .16em; text-transform: uppercase; margin-top: 15px; display: block; }
+  .yc2-title { font-family: Candara, "Trebuchet MS", sans-serif; font-size: 22px; line-height: 1.05; margin: 7px 0 8px; max-width: 245px; }
+  .yc2-copy { font-family: Candara, "Trebuchet MS", sans-serif; font-size: 10px; line-height: 1.45; max-width: 235px; opacity: .82; }
+  .yc2-cta { display: inline-block; font-size: 9px; font-weight: 700; padding: 6px 10px; margin-top: 12px; border-radius: 3px; }
+  .yc2-swatches { display: flex; gap: 5px; margin-top: 13px; }
+  .yc2-swatches i { width: 30px; height: 10px; border-radius: 2px; display: block; }
+  .yc2-legend { font-family: ui-monospace, Consolas, monospace; font-size: 7px; letter-spacing: .06em; margin-top: 4px; opacity: .65; }
+  .yc2-price { font-family: ui-monospace, Consolas, monospace; font-size: 10px; margin-top: 7px; }
+
+  .yc2-a { background: #171129; color: #F4F0FF; }
+  .yc2-a .yc2-eyebrow, .yc2-a .yc2-price { color: #C4B5FD; }
+  .yc2-a .yc2-cta { background: #8B5CF6; color: #fff; box-shadow: 0 0 14px rgba(139,92,246,.7); animation: yc2-pulse 2s ease-in-out infinite; }
+  .yc2-a .yc2-swatches i:nth-child(1) { background: #6D28D9; }
+  .yc2-a .yc2-swatches i:nth-child(2) { background: #8B5CF6; }
+  .yc2-a .yc2-swatches i:nth-child(3) { background: #C4B5FD; }
+
+  .yc2-b { background: #1A0B2E; color: #FFF4FF; }
+  .yc2-b .yc2-eyebrow, .yc2-b .yc2-price { color: #E879F9; }
+  .yc2-b .yc2-cta { background: #A855F7; color: #fff; box-shadow: 0 0 18px rgba(232,121,249,.75); animation: yc2-pulse 1.7s ease-in-out infinite, yc2-slide 3s ease-in-out infinite; }
+  .yc2-b .yc2-swatches i:nth-child(1) { background: #7C3AED; }
+  .yc2-b .yc2-swatches i:nth-child(2) { background: #A855F7; }
+  .yc2-b .yc2-swatches i:nth-child(3) { background: #E879F9; }
+
+  .yc2-c { background: #22142E; color: #F7F0FA; }
+  .yc2-c .yc2-eyebrow, .yc2-c .yc2-price { color: #D8B4FE; }
+  .yc2-c .yc2-cta { background: #7E3D8F; color: #fff; box-shadow: 0 0 12px rgba(126,61,143,.6); animation: yc2-rise 1.1s ease both; }
+  .yc2-c .yc2-title { animation: yc2-rise 1.1s .12s ease both; }
+  .yc2-c .yc2-swatches i:nth-child(1) { background: #4C1D95; }
+  .yc2-c .yc2-swatches i:nth-child(2) { background: #7E3D8F; }
+  .yc2-c .yc2-swatches i:nth-child(3) { background: #D8B4FE; }
+
+  @keyframes yc2-pulse { 0%, 100% { filter: brightness(1); } 50% { filter: brightness(1.25); } }
+  @keyframes yc2-slide { 0%, 80%, 100% { transform: translateY(0); } 90% { transform: translateY(-3px); } }
+  @keyframes yc2-rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .yc2-demo, .yc2-demo * { animation: none !important; } }
+</style>
+
+<div class="yc2-grid cards">
+  <div class="card" data-choice="violeta" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="yc2-demo yc2-a">
+        <div class="yc2-nav"><b>YersonComponents</b><span>Componentes</span><span>Catálogo</span><span>Carrito</span></div>
+        <span class="yc2-eyebrow">GPU / 4070S-12G</span>
+        <div class="yc2-title">Potencia que se nota, sin ruido.</div>
+        <div class="yc2-copy">1440p estable y tres monitores. Precio confirmado con stock.</div>
+        <span class="yc2-cta">Agregar · $589</span>
+        <div class="yc2-swatches"><i></i><i></i><i></i></div>
+        <div class="yc2-legend">índigo · violeta · lavanda</div>
+        <div class="yc2-price">$589.00</div>
+      </div>
+    </div>
+    <div class="card-body"><h3>Violeta profundo</h3><p>Índigo, violeta y lavanda sobre fondo violeta oscuro. El más equilibrado de los tres.</p></div>
+  </div>
+
+  <div class="card" data-choice="electrico" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="yc2-demo yc2-b">
+        <div class="yc2-nav"><b>YersonComponents</b><span>Componentes</span><span>Catálogo</span><span>Carrito</span></div>
+        <span class="yc2-eyebrow">GPU / 4070S-12G</span>
+        <div class="yc2-title">Potencia que se nota, sin ruido.</div>
+        <div class="yc2-copy">1440p estable y tres monitores. Precio confirmado con stock.</div>
+        <span class="yc2-cta">Agregar · $589</span>
+        <div class="yc2-swatches"><i></i><i></i><i></i></div>
+        <div class="yc2-legend">violeta · orquídea · fucsia</div>
+        <div class="yc2-price">$589.00</div>
+      </div>
+    </div>
+    <div class="card-body"><h3>Morado eléctrico</h3><p>Violeta, orquídea y fucsia con glow más fuerte y botón que respira y salta. El más llamativo.</p></div>
+  </div>
+
+  <div class="card" data-choice="ciruela" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="yc2-demo yc2-c">
+        <div class="yc2-nav"><b>YersonComponents</b><span>Componentes</span><span>Catálogo</span><span>Carrito</span></div>
+        <span class="yc2-eyebrow">GPU / 4070S-12G</span>
+        <div class="yc2-title">Potencia que se nota, sin ruido.</div>
+        <div class="yc2-copy">1440p estable y tres monitores. Precio confirmado con stock.</div>
+        <span class="yc2-cta">Agregar · $589</span>
+        <div class="yc2-swatches"><i></i><i></i><i></i></div>
+        <div class="yc2-legend">índigo · ciruela · lavanda</div>
+        <div class="yc2-price">$589.00</div>
+      </div>
+    </div>
+    <div class="card-body"><h3>Ciruela y lavanda</h3><p>Morado más apagado y editorial, con entrada escalonada. Menos neón, más taller.</p></div>
+  </div>
+</div>

@@ -1,0 +1,144 @@
+- generic [active] [ref=e1] [box=0,0,390,5581]:
+  - link "Saltar al contenido" [ref=e2] [cursor=pointer] [box=16,-64,155,45]:
+    - /url: "#contenido"
+  - banner [ref=e3] [box=0,0,390,202]:
+    - generic [ref=e4] [box=20,0,350,74]:
+      - link "YersonComponents, inicio" [ref=e5] [cursor=pointer] [box=20,16,187,41]:
+        - /url: index.html
+        - generic [ref=e7] [box=60,16,147,41]:
+          - text: YersonComponents
+          - generic [ref=e8] [box=60,37,147,21]: Hardware seleccionado
+      - generic [ref=e14] [box=231,15,144,45]:
+        - button "Carrito 0" [ref=e15] [cursor=pointer] [box=231,15,107,45]:
+          - text: Carrito
+          - generic [ref=e16] [box=297,27,24,20]: "0"
+        - button "Abrir menú" [ref=e152] [cursor=pointer] [box=349,18,26,38]
+    - navigation "Navegación móvil" [ref=e154] [box=0,74,390,127]:
+      - link "Componentes" [ref=e155] [cursor=pointer] [box=20,88,350,24]:
+        - /url: index.html
+      - link "Catálogo" [ref=e156] [cursor=pointer] [box=20,111,350,24]:
+        - /url: index.html#catalogo
+      - link "Acerca de mí" [ref=e157] [cursor=pointer] [box=20,135,350,24]:
+        - /url: acerca.html
+      - link "Contacto" [ref=e158] [cursor=pointer] [box=20,158,350,24]:
+        - /url: contacto.html
+  - main [ref=e17] [box=0,202,390,4826]:
+    - generic [ref=e19] [box=20,266,350,974]:
+      - generic [ref=e20] [box=20,266,350,428]:
+        - generic [ref=e21] [box=20,271,309,17]: GPUs, CPUs, RAM DDR5 y refrigeración
+        - heading "Componentes elegidos para tu próximo ensamble." [level=1] [ref=e22] [box=20,292,350,132]
+        - paragraph [ref=e23] [box=20,448,350,83]:
+          - text: Reviso socket, fuente y espacio del gabinete antes de sugerirte una pieza.
+          - strong [ref=e24] [box=20,479,324,49]: Lo que llega a tu mesa ya fue contrastado.
+        - generic [ref=e25] [box=20,563,350,131]:
+          - generic [ref=e26] [box=20,563,350,74]:
+            - generic [ref=e27] [box=20,563,350,17]: Correo para recibir la checklist
+            - textbox "Correo para recibir la checklist" [ref=e28] [box=20,586,350,52]:
+              - /placeholder: tu@correo.com
+          - button "Enviar checklist" [ref=e29] [cursor=pointer] [box=20,649,125,45]
+      - generic [ref=e31] [box=20,774,350,466]:
+        - generic [ref=e32] [box=43,797,303,31]:
+          - generic [ref=e33] [box=43,797,149,17]: Ficha 001 / ensamble
+          - generic [ref=e34] [box=250,797,97,17]: Revisión 2026
+        - generic [ref=e35] [box=43,828,303,372]:
+          - heading "Compatibilidad antes del despacho" [level=2] [ref=e36] [box=43,844,303,58]
+          - paragraph [ref=e37] [box=43,926,303,83]: Cada pedido se revisa contra tu configuración actual, no solo contra el catálogo.
+          - generic [ref=e38] [box=43,1041,303,159]:
+            - generic [ref=e39] [box=43,1042,303,40]:
+              - term [ref=e40] [box=43,1051,43,21]: Socket
+              - definition [ref=e41] [box=262,1051,84,21]: AM5 / LGA1700
+            - generic [ref=e42] [box=43,1082,303,40]:
+              - term [ref=e43] [box=43,1090,51,21]: Memoria
+              - definition [ref=e44] [box=250,1090,97,21]: DDR5 · 6000 MT/s
+            - generic [ref=e45] [box=43,1121,303,40]:
+              - term [ref=e46] [box=43,1130,130,21]: Fuente recomendada
+              - definition [ref=e47] [box=253,1130,93,21]: 650 W o superior
+            - generic [ref=e48] [box=43,1161,303,40]:
+              - term [ref=e49] [box=43,1170,51,21]: Empaque
+              - definition [ref=e50] [box=187,1170,160,21]: Antiestático · espuma 22 mm
+    - region [ref=e51] [box=0,1312,390,1891]:
+      - generic [ref=e52] [box=20,1377,350,1754]:
+        - generic [ref=e53] [box=20,1377,350,177]:
+          - generic [ref=e54] [box=20,1377,350,90]:
+            - generic [ref=e55] [box=20,1382,74,17]: Proceso
+            - heading "Tres comprobaciones antes de enviar" [level=2] [ref=e56] [box=20,1402,350,64]
+          - paragraph [ref=e57] [box=20,1499,350,55]: "Sin promesas amplias: esto es lo que se revisa en cada lista de piezas."
+        - generic [ref=e58] [box=20,1602,350,1528]:
+          - article [ref=e59] [box=20,1603,350,491]:
+            - generic [ref=e60] [box=20,1635,56,22]: "01"
+            - heading "Compatible con tu placa" [level=3] [ref=e62] [box=108,1635,262,28]
+            - paragraph [ref=e63] [box=20,1703,56,358]: Contrastamos socket, chipset, zócalo del disipador y ranuras libres con el modelo exacto de tu equipo.
+          - article [ref=e64] [box=20,2095,350,570]:
+            - generic [ref=e65] [box=20,2127,56,22]: "02"
+            - heading "Presupuesto eléctrico claro" [level=3] [ref=e67] [box=108,2127,262,56]
+            - paragraph [ref=e68] [box=20,2223,56,410]: Calculamos consumo estimado y dejo margen para picos de carga. Si la fuente queda justa, lo digo antes de que compres.
+          - article [ref=e69] [box=20,2665,350,466]:
+            - generic [ref=e70] [box=20,2697,56,22]: "03"
+            - heading "Protección en el viaje" [level=3] [ref=e72] [box=108,2697,262,28]
+            - paragraph [ref=e73] [box=20,2765,56,333]: Bolsa antiestática, espuma de alta densidad y caja reforzada. El embalaje se elige según el componente.
+    - region [ref=e74] [box=0,3203,390,1825]:
+      - generic [ref=e75] [box=20,3268,350,1688]:
+        - generic [ref=e76] [box=20,3268,350,145]:
+          - generic [ref=e77] [box=20,3268,350,58]:
+            - generic [ref=e78] [box=20,3273,82,17]: Catálogo
+            - heading "Piezas disponibles" [level=2] [ref=e79] [box=20,3293,350,32]
+          - paragraph [ref=e80] [box=20,3358,350,55]: Precios en USD. La cotización final se confirma con stock y tiempo de entrega.
+        - generic [ref=e81] [box=20,3461,350,1495]:
+          - article [ref=e82] [box=20,3461,350,477]:
+            - img "Dibujo esquemático de una tarjeta gráfica con dos ventiladores" [ref=e84] [box=40,3499,310,232]
+            - generic [ref=e92] [box=20,3771,350,17]: GPU · 4070S-12G
+            - heading "RTX 4070 Super 12GB OC" [level=3] [ref=e93] [box=20,3792,350,23]
+            - paragraph [ref=e94] [box=20,3823,350,46]: Triple ventilador, 1440p estable y salida para tres monitores.
+            - generic [ref=e95] [box=20,3869,350,69]:
+              - generic [ref=e96] [box=20,3900,79,31]: $589.00
+              - button "Agregar" [ref=e97] [cursor=pointer] [box=288,3893,82,45]
+          - article [ref=e98] [box=20,3970,350,477]:
+            - img "Dibujo esquemático de un módulo de memoria DDR5" [ref=e100] [box=40,4008,310,232]
+            - generic [ref=e105] [box=20,4280,350,17]: RAM · DDR5-6000
+            - heading "Kit DDR5 32GB (2x16GB) 6000MHz" [level=3] [ref=e106] [box=20,4301,350,23]
+            - paragraph [ref=e107] [box=20,4332,350,46]: Latencia CL30, perfil EXPO y altura compatible con disipadores de aire.
+            - generic [ref=e108] [box=20,4378,350,69]:
+              - generic [ref=e109] [box=20,4409,79,31]: $124.00
+              - button "Agregar" [ref=e110] [cursor=pointer] [box=288,4402,82,45]
+          - article [ref=e111] [box=20,4479,350,477]:
+            - img "Dibujo esquemático de una unidad SSD M.2 con disipador" [ref=e113] [box=40,4517,310,232]
+            - generic [ref=e119] [box=20,4789,350,17]: SSD · NVME-2TB
+            - heading "SSD M.2 NVMe 2TB PCIe 4.0" [level=3] [ref=e120] [box=20,4810,350,23]
+            - paragraph [ref=e121] [box=20,4841,350,46]: Lecturas de hasta 7,400 MB/s con disipador incluido para cargas largas.
+            - generic [ref=e122] [box=20,4887,350,69]:
+              - generic [ref=e123] [box=20,4918,79,31]: $138.00
+              - button "Agregar" [ref=e124] [cursor=pointer] [box=288,4911,82,45]
+  - contentinfo [ref=e125] [box=0,5028,390,554]:
+    - generic [ref=e126] [box=20,5085,350,433]:
+      - generic [ref=e127] [box=20,5085,350,93]:
+        - link "YersonComponents Hardware seleccionado" [ref=e128] [cursor=pointer] [box=20,5085,196,31]:
+          - /url: index.html
+          - generic [ref=e130] [box=61,5085,154,31]:
+            - text: YersonComponents
+            - generic [ref=e131] [box=61,5105,154,11]: Hardware seleccionado
+        - paragraph [ref=e132] [box=20,5123,350,55]: Venta de componentes y asesoría para armados a medida.
+      - generic [ref=e133] [box=20,5210,350,142]:
+        - heading "Navegación" [level=2] [ref=e134] [box=20,5210,350,12]
+        - list [ref=e135] [box=20,5238,350,114]:
+          - listitem [ref=e136] [box=20,5238,350,23]:
+            - link "Componentes" [ref=e137] [cursor=pointer] [box=20,5240,83,17]:
+              - /url: index.html
+          - listitem [ref=e138] [box=20,5268,350,23]:
+            - link "Catálogo" [ref=e139] [cursor=pointer] [box=20,5270,53,17]:
+              - /url: index.html#catalogo
+          - listitem [ref=e140] [box=20,5299,350,23]:
+            - link "Acerca de mí" [ref=e141] [cursor=pointer] [box=20,5301,76,17]:
+              - /url: acerca.html
+          - listitem [ref=e142] [box=20,5329,350,23]:
+            - link "Contacto y cotizaciones" [ref=e143] [cursor=pointer] [box=20,5331,141,17]:
+              - /url: contacto.html
+      - generic [ref=e144] [box=20,5384,350,134]:
+        - heading "Contacto y derechos" [level=2] [ref=e145] [box=20,5384,350,12]
+        - list [ref=e146] [box=20,5411,350,106]:
+          - listitem [ref=e147] [box=20,5411,350,23]:
+            - link "ventas@yersoncomponents.com" [ref=e148] [cursor=pointer] [box=20,5413,198,17]:
+              - /url: mailto:ventas@yersoncomponents.com
+          - listitem [ref=e149] [box=20,5442,350,23]:
+            - link "WhatsApp directo" [ref=e150] [cursor=pointer] [box=20,5444,108,17]:
+              - /url: https://wa.me/573000000000
+          - listitem [ref=e151] [box=20,5472,350,45]: © 2026 YersonComponents. Todos los derechos reservados.

@@ -1,0 +1,113 @@
+<h2>¿Qué tipo de «vida» le pones?</h2>
+<p class="subtitle">Tres direcciones con más color, movimiento y una tipografía más redonda. Mira las miniaturas animadas y haz clic en la que quieras.</p>
+
+<style>
+  .yc-options { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; }
+  .yc-card .card-image { display: block; padding: 0; aspect-ratio: auto; }
+  .yc-demo { min-height: 210px; padding: 14px 16px 18px; overflow: hidden; position: relative; }
+  .yc-demo * { box-sizing: border-box; }
+  .yc-nav { display: flex; align-items: center; gap: 10px; font-size: 9px; letter-spacing: .08em; text-transform: uppercase; padding-bottom: 9px; border-bottom: 1px solid currentColor; }
+  .yc-nav b { font-size: 11px; letter-spacing: -.02em; text-transform: none; }
+  .yc-nav span:last-child { margin-left: auto; }
+  .yc-eyebrow { font-size: 8px; letter-spacing: .18em; text-transform: uppercase; margin-top: 16px; display: inline-block; }
+  .yc-title { font-size: 22px; line-height: 1.05; margin: 6px 0 8px; max-width: 240px; }
+  .yc-copy { font-size: 10px; line-height: 1.45; max-width: 230px; opacity: .8; }
+  .yc-cta { display: inline-block; font-size: 9px; font-weight: 700; padding: 6px 10px; margin-top: 12px; border-radius: 3px; }
+  .yc-chips { display: flex; gap: 5px; margin-top: 12px; }
+  .yc-chip { width: 26px; height: 8px; border-radius: 2px; }
+  .yc-price { font-family: ui-monospace, Consolas, monospace; font-size: 10px; margin-top: 10px; }
+
+  /* A — taller en color */
+  .yc-a { background: #F3F0E8; color: #1B1A17; }
+  .yc-a .yc-title, .yc-a b { font-family: "Trebuchet MS", Candara, sans-serif; }
+  .yc-a .yc-eyebrow { border-left: 3px solid #C4552A; padding-left: 6px; }
+  .yc-a .yc-cta { background: #1B1A17; color: #F3F0E8; animation: yc-a-pop 2.4s ease-in-out infinite; }
+  .yc-a .yc-chips i:nth-child(1) { background: #C4552A; }
+  .yc-a .yc-chips i:nth-child(2) { background: #D99A2B; }
+  .yc-a .yc-chips i:nth-child(3) { background: #6F8F6A; }
+  .yc-a .yc-price { color: #C4552A; }
+  @keyframes yc-a-pop { 0%, 80%, 100% { transform: scale(1); } 90% { transform: scale(1.06); } }
+
+  /* B — neón nocturno */
+  .yc-b { background: #14131B; color: #F4F1EA; }
+  .yc-b .yc-title, .yc-b b { font-family: Candara, "Trebuchet MS", sans-serif; }
+  .yc-b .yc-nav { border-color: rgba(244,241,234,.25); }
+  .yc-b .yc-eyebrow { color: #7EE0C0; }
+  .yc-b .yc-cta { background: #7EE0C0; color: #14131B; box-shadow: 0 0 16px rgba(126,224,192,.65); animation: yc-b-glow 2s ease-in-out infinite; }
+  .yc-b .yc-chips i:nth-child(1) { background: #7EE0C0; }
+  .yc-b .yc-chips i:nth-child(2) { background: #FF8A6B; }
+  .yc-b .yc-chips i:nth-child(3) { background: #C9A7FF; }
+  .yc-b .yc-price { color: #7EE0C0; }
+  @keyframes yc-b-glow { 0%, 100% { box-shadow: 0 0 10px rgba(126,224,192,.4); } 50% { box-shadow: 0 0 22px rgba(126,224,192,.85); } }
+
+  /* C — papel vivo */
+  .yc-c { background: #F3F0E8; color: #1B1A17; }
+  .yc-c .yc-title, .yc-c b { font-family: Candara, "Trebuchet MS", sans-serif; }
+  .yc-c .yc-eyebrow { color: #C4552A; animation: yc-c-in 1.2s ease both; }
+  .yc-c .yc-title { animation: yc-c-in 1.2s .12s ease both; }
+  .yc-c .yc-copy { animation: yc-c-in 1.2s .24s ease both; }
+  .yc-c .yc-cta { background: #C4552A; color: #fff; border-radius: 2px; animation: yc-c-in 1.2s .36s ease both; }
+  .yc-c .yc-nav span:last-child { color: #2E6470; }
+  .yc-c .yc-chips i:nth-child(1) { background: #C4552A; }
+  .yc-c .yc-chips i:nth-child(2) { background: #2E6470; }
+  .yc-c .yc-chips i:nth-child(3) { background: #F3F0E8; border: 1px solid rgba(27,26,23,.35); }
+  .yc-c .yc-price { color: #2E6470; }
+  @keyframes yc-c-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+  @media (prefers-reduced-motion: reduce) {
+    .yc-demo, .yc-demo * { animation: none !important; }
+  }
+</style>
+
+<div class="yc-options cards">
+  <div class="card" data-choice="a" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="yc-demo yc-a">
+        <div class="yc-nav"><b>YersonComponents</b><span>Componentes</span><span>Catálogo</span><span>Carrito</span></div>
+        <span class="yc-eyebrow">GPU / 4070S-12G</span>
+        <div class="yc-title">Potencia que se nota, sin ruido.</div>
+        <div class="yc-copy">1440p estable y tres monitores. Precio confirmado con stock.</div>
+        <span class="yc-cta">Agregar · $589</span>
+        <div class="yc-chips"><i class="yc-chip"></i><i class="yc-chip"></i><i class="yc-chip"></i></div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>A · Taller en color</h3>
+      <p>Papel y tinta con tres tonos cálidos como códigos. Titulares Trebuchet, botón con latido suave.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="b" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="yc-demo yc-b">
+        <div class="yc-nav"><b>YersonComponents</b><span>Componentes</span><span>Catálogo</span><span>Carrito</span></div>
+        <span class="yc-eyebrow">GPU / 4070S-12G</span>
+        <div class="yc-title">Potencia que se nota, sin ruido.</div>
+        <div class="yc-copy">1440p estable y tres monitores. Precio confirmado con stock.</div>
+        <span class="yc-cta">Agregar · $589</span>
+        <div class="yc-chips"><i class="yc-chip"></i><i class="yc-chip"></i><i class="yc-chip"></i></div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>B · Neón nocturno</h3>
+      <p>Fondo oscuro, menta y coral con glow pulsante. El cambio más fuerte; se acerca al estilo genérico que descartamos.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="c" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="yc-demo yc-c">
+        <div class="yc-nav"><b>YersonComponents</b><span>Componentes</span><span>Catálogo</span><span>Carrito</span></div>
+        <span class="yc-eyebrow">GPU / 4070S-12G</span>
+        <div class="yc-title">Potencia que se nota, sin ruido.</div>
+        <div class="yc-copy">1440p estable y tres monitores. Precio confirmado con stock.</div>
+        <span class="yc-cta">Agregar · $589</span>
+        <div class="yc-chips"><i class="yc-chip"></i><i class="yc-chip"></i><i class="yc-chip"></i></div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>C · Papel vivo <span class="label">recomendada</span></h3>
+      <p>Papel y tinta, terracota más azul petróleo para datos. Titulares Candara y entrada escalonada del contenido.</p>
+    </div>
+  </div>
+</div>

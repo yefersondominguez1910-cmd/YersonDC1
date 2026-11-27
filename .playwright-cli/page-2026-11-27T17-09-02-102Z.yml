@@ -1,0 +1,142 @@
+- generic [active] [ref=e1]:
+  - link "Saltar al contenido" [ref=e2] [cursor=pointer]:
+    - /url: "#contenido"
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "YersonComponents, inicio" [ref=e5] [cursor=pointer]:
+        - /url: index.html
+        - generic [ref=e7]:
+          - text: YersonComponents
+          - generic [ref=e8]: Hardware seleccionado
+      - navigation "Navegación principal" [ref=e9]:
+        - link "Componentes" [ref=e10] [cursor=pointer]:
+          - /url: index.html
+        - link "Catálogo" [ref=e11] [cursor=pointer]:
+          - /url: index.html#catalogo
+        - link "Acerca de mí" [ref=e12] [cursor=pointer]:
+          - /url: acerca.html
+        - link "Contacto" [ref=e13] [cursor=pointer]:
+          - /url: contacto.html
+      - button "Carrito 0" [ref=e15] [cursor=pointer]:
+        - text: Carrito
+        - generic [ref=e16]: "0"
+  - main [ref=e17]:
+    - generic [ref=e19]:
+      - generic [ref=e20]:
+        - generic [ref=e21]: GPUs, CPUs, RAM DDR5 y refrigeración
+        - heading "Componentes elegidos para tu próximo ensamble." [level=1] [ref=e22]
+        - paragraph [ref=e23]:
+          - text: Reviso socket, fuente y espacio del gabinete antes de sugerirte una pieza.
+          - strong [ref=e24]: Lo que llega a tu mesa ya fue contrastado.
+        - generic [ref=e25]:
+          - generic [ref=e26]:
+            - generic [ref=e27]: Correo para recibir la checklist
+            - textbox "Correo para recibir la checklist" [ref=e28]:
+              - /placeholder: tu@correo.com
+          - button "Enviar checklist" [ref=e29] [cursor=pointer]
+      - generic [ref=e31]:
+        - generic [ref=e32]:
+          - generic [ref=e33]: Ficha 001 / ensamble
+          - generic [ref=e34]: Revisión 2026
+        - generic [ref=e35]:
+          - heading "Compatibilidad antes del despacho" [level=2] [ref=e36]
+          - paragraph [ref=e37]: Cada pedido se revisa contra tu configuración actual, no solo contra el catálogo.
+          - generic [ref=e38]:
+            - generic [ref=e39]:
+              - term [ref=e40]: Socket
+              - definition [ref=e41]: AM5 / LGA1700
+            - generic [ref=e42]:
+              - term [ref=e43]: Memoria
+              - definition [ref=e44]: DDR5 · 6000 MT/s
+            - generic [ref=e45]:
+              - term [ref=e46]: Fuente recomendada
+              - definition [ref=e47]: 650 W o superior
+            - generic [ref=e48]:
+              - term [ref=e49]: Empaque
+              - definition [ref=e50]: Antiestático · espuma 22 mm
+    - region [ref=e51]:
+      - generic [ref=e52]:
+        - generic [ref=e53]:
+          - generic [ref=e54]:
+            - generic [ref=e55]: Proceso
+            - heading "Tres comprobaciones antes de enviar" [level=2] [ref=e56]
+          - paragraph [ref=e57]: "Sin promesas amplias: esto es lo que se revisa en cada lista de piezas."
+        - generic [ref=e58]:
+          - article [ref=e59]:
+            - generic [ref=e60]: "01"
+            - heading "Compatible con tu placa" [level=3] [ref=e62]
+            - paragraph [ref=e63]: Contrastamos socket, chipset, zócalo del disipador y ranuras libres con el modelo exacto de tu equipo.
+          - article [ref=e64]:
+            - generic [ref=e65]: "02"
+            - heading "Presupuesto eléctrico claro" [level=3] [ref=e67]
+            - paragraph [ref=e68]: Calculamos consumo estimado y dejo margen para picos de carga. Si la fuente queda justa, lo digo antes de que compres.
+          - article [ref=e69]:
+            - generic [ref=e70]: "03"
+            - heading "Protección en el viaje" [level=3] [ref=e72]
+            - paragraph [ref=e73]: Bolsa antiestática, espuma de alta densidad y caja reforzada. El embalaje se elige según el componente.
+    - region [ref=e74]:
+      - generic [ref=e75]:
+        - generic [ref=e76]:
+          - generic [ref=e77]:
+            - generic [ref=e78]: Catálogo
+            - heading "Piezas disponibles" [level=2] [ref=e79]
+          - paragraph [ref=e80]: Precios en USD. La cotización final se confirma con stock y tiempo de entrega.
+        - generic [ref=e81]:
+          - article [ref=e82]:
+            - img "Dibujo esquemático de una tarjeta gráfica con dos ventiladores" [ref=e84]
+            - generic [ref=e92]: GPU · 4070S-12G
+            - heading "RTX 4070 Super 12GB OC" [level=3] [ref=e93]
+            - paragraph [ref=e94]: Triple ventilador, 1440p estable y salida para tres monitores.
+            - generic [ref=e95]:
+              - generic [ref=e96]: $589.00
+              - button "Agregar" [ref=e97] [cursor=pointer]
+          - article [ref=e98]:
+            - img "Dibujo esquemático de un módulo de memoria DDR5" [ref=e100]
+            - generic [ref=e105]: RAM · DDR5-6000
+            - heading "Kit DDR5 32GB (2x16GB) 6000MHz" [level=3] [ref=e106]
+            - paragraph [ref=e107]: Latencia CL30, perfil EXPO y altura compatible con disipadores de aire.
+            - generic [ref=e108]:
+              - generic [ref=e109]: $124.00
+              - button "Agregar" [ref=e110] [cursor=pointer]
+          - article [ref=e111]:
+            - img "Dibujo esquemático de una unidad SSD M.2 con disipador" [ref=e113]
+            - generic [ref=e119]: SSD · NVME-2TB
+            - heading "SSD M.2 NVMe 2TB PCIe 4.0" [level=3] [ref=e120]
+            - paragraph [ref=e121]: Lecturas de hasta 7,400 MB/s con disipador incluido para cargas largas.
+            - generic [ref=e122]:
+              - generic [ref=e123]: $138.00
+              - button "Agregar" [ref=e124] [cursor=pointer]
+  - contentinfo [ref=e125]:
+    - generic [ref=e126]:
+      - generic [ref=e127]:
+        - link "YersonComponents Hardware seleccionado" [ref=e128] [cursor=pointer]:
+          - /url: index.html
+          - generic [ref=e130]:
+            - text: YersonComponents
+            - generic [ref=e131]: Hardware seleccionado
+        - paragraph [ref=e132]: Venta de componentes y asesoría para armados a medida.
+      - generic [ref=e133]:
+        - heading "Navegación" [level=2] [ref=e134]
+        - list [ref=e135]:
+          - listitem [ref=e136]:
+            - link "Componentes" [ref=e137] [cursor=pointer]:
+              - /url: index.html
+          - listitem [ref=e138]:
+            - link "Catálogo" [ref=e139] [cursor=pointer]:
+              - /url: index.html#catalogo
+          - listitem [ref=e140]:
+            - link "Acerca de mí" [ref=e141] [cursor=pointer]:
+              - /url: acerca.html
+          - listitem [ref=e142]:
+            - link "Contacto y cotizaciones" [ref=e143] [cursor=pointer]:
+              - /url: contacto.html
+      - generic [ref=e144]:
+        - heading "Contacto y derechos" [level=2] [ref=e145]
+        - list [ref=e146]:
+          - listitem [ref=e147]:
+            - link "ventas@yersoncomponents.com" [ref=e148] [cursor=pointer]:
+              - /url: mailto:ventas@yersoncomponents.com
+          - listitem [ref=e149]:
+            - link "WhatsApp directo" [ref=e150] [cursor=pointer]:
+              - /url: https://wa.me/573000000000
+          - listitem [ref=e151]: © 2026 YersonComponents. Todos los derechos reservados.
